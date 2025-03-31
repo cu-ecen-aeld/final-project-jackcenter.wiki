@@ -25,8 +25,7 @@ TBD: Modify the content below:
 
 Buildroot at [final-project-jackcenter](https://github.com/cu-ecen-aeld/final-project-jackcenter)
 
-Application code will be hosted in in a repository at [TBD]
-
+Application code will be hosted in in a repository at [final-project-application-servo-driver](https://github.com/jackcenter/final-project-application-servo-driver)
 ## Team project members:
 Jack Center
 
