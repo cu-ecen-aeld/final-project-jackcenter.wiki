@@ -9,13 +9,13 @@ Buildroot
 Raspberry Pi 4 provided by the project team.
 
 # Open Source Projects Used
-The pigpio Library
+The pigpio Library (https://abyz.me.uk/rpi/pigpio/)
 
 # Previously Discussed Content
-The Buildroot content will be relied on. Also the driver code will be used to guide driver development.
+The Buildroot content will be relied on. Also, the driver code created in class will be used to guide driver development.
 
 # New Content
-GPIO driver development and testing on a system that doesn't have access the the hardware.
+GPIO driver development and automated testing on a system that doesn't have access to the hardware.
 
 # Shared Material
 N/A
@@ -25,7 +25,7 @@ TBD: Modify the content below:
 
 Buildroot at [final-project-jackcenter](https://github.com/cu-ecen-aeld/final-project-jackcenter)
 
-Application code will be hosted in in a repository at [final-project-application-servo-driver](https://github.com/jackcenter/final-project-application-servo-driver)
+The application code will be hosted in a repository at [final-project-application-servo-driver](https://github.com/jackcenter/final-project-application-servo-driver)
 ## Team project members:
 Jack Center
 
