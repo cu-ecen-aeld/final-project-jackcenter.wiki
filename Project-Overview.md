@@ -3,7 +3,7 @@ This project will develop a servo driver for the Raspberry Pi 4. The goal is to 
 
 ![Hardware Layout Diagrams](images/servo_driver_diagram.png)
 
-First, a test application will be developed to ensure the servo(s) can be controlled through their full range of motion. Next, a teleoperation applicaiton will be developed for manual servo control using some yet to be determined input device. Finally, and as a stretch goal, an application with some level of autonomous functionality will be developed. An example would be a system that can visually track an easily identifiable object using the servos to control pan, tilt, or both.
+First, a test application will be developed to ensure the servo(s) can be controlled through their full range of motion. Next, a teleoperation applicaiton will be developed for manual servo control using a keyboard.
 
 # Target Build System
 Buildroot
@@ -34,3 +34,7 @@ Jack Center
 
 # Links
 [Project Page](https://github.com/users/jackcenter/projects/2)
+
+# Future Work
+- Add mutex for device data access
+- Add configuration for servors to allow different ranges of motion
