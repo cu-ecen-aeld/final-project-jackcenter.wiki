@@ -2,7 +2,9 @@
 This page provides an overview of Jack Center's contribution to the AESD Final Project.
 
 # Video Outline  
-See <TODO: LINK>  
+See: https://youtu.be/e9LFNIp1k20
+There was a problem with the video export, making it difficult to see things happen live due to lag. I talk through what is happening and the video does eventually catch up.
+ 
 The video demonstrates the following:  
 - Hardware setup for two Pulse Width Modulation (PWM) devices  
 - Device Tree Overlay (DTO) used to attach the custom driver to the PWM pins  
