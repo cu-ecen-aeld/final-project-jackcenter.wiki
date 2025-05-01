@@ -3,7 +3,9 @@ This project will develop a servo driver for the Raspberry Pi 4. The goal is to 
 
 ![Hardware Layout Diagrams](images/servo_driver_diagram.png)
 
-First, a test application will be developed to ensure the servo(s) can be controlled through their full range of motion. Next, a teleoperation applicaiton will be developed for manual servo control using a keyboard.
+First, a test application will be developed to ensure the servo(s) can be controlled through their full range of motion. Next, a teleoperation application will be developed for manual servo control using a keyboard.
+
+Notes for how to the PWM device was created in kernel space are available [here](https://github.com/cu-ecen-aeld/final-project-jackcenter/wiki/Rpi-PWM-Device)
 
 # Target Build System
 Buildroot
