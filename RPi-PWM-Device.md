@@ -36,7 +36,7 @@ echo 0 > /sys/class/pwm/pwmchip0/pwm0/enable
 ```
 
 ## Using a Device Tree Overlay for Kernel Space
-To access a PWM device from kernel space, you need to create a device node in the Device Tree. A working example is shown below:
+To access a PWM device from kernel space, you need to define it in the Device Tree. A working overlay example is shown below. The overlay must be compiled using (`dtc -@ -I dts -O dtb -o my-overlay.dtbo my-overlay.dts`), then placed in `buildroot/output/images/rpi-firmware/overlays`,  and finally enabled by adding `dtoverlay=my-overlay` to `config.txt`. While Buildroot can be configured to automatically build and install overlays, this was not tested at the time of writing.
 ```bash
 /dts-v1/;
 /plugin/;
